@@ -1,0 +1,49 @@
+$color-blue: #0d6efd;
+$color-indigo: #6610f2;
+$color-purple: #6f42c1;
+$color-pink: #d63384;
+$color-danger: #dc3545;
+$color-orange: #fd7e14;
+$color-yellow: #ffc107;
+$color-green: #198754;
+$color-teal: #20c997;
+$color-cyan: #0dcaf0;
+$color-white: #fff;
+$color-gray: #6c757d;
+$color-gray-dark: #343a40;
+$color-primary: #0d6efd;
+$color-secondary: #6c757d;
+$color-light: #f8f9fa;
+$color-dark: #212529;
+$color-red:red;
+
+$box-shadow:0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+
+@mixin center-x {
+    display: flex !important;
+    justify-content: center;
+}
+
+@mixin center-y {
+    display: flex !important;
+    align-items: center;
+}
+
+@mixin center-x-y {
+    @include center-x();
+    @include center-y();
+}
+
+@font-face {
+    font-family: "IranSansWeb";
+    src: url("../fonts/IRANSansWeb_Light.eot");
+    src: url("../fonts/IRANSansWeb.woff2") format("woff2"),
+        url("../fonts/IRANSansWeb.woff") format("woff"),
+        url("../fonts/IRANSansWeb.ttf") format("truetype");
+}
+
+* {
+    font-family: "IranSansWeb";
+    direction: rtl;
+    outline: none;
+}
