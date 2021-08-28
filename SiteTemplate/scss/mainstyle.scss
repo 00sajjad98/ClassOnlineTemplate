@@ -52,7 +52,7 @@ $box-shadow:0 .125rem .25rem rgba(0, 0, 0, .075) !important;
     font-family: "IranSansWeb";
     direction: rtl;
     outline: none;
-    color:$color-black
+    color: $color-black
 }
 
 body {
@@ -60,7 +60,8 @@ body {
 }
 
 
-a{
+a,
+a:hover {
     text-decoration: none;
 }
 
