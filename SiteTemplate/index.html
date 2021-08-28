@@ -57,9 +57,11 @@
 
             <div class="sidebar-header-arrow-icon">
 
-                <span></span>
-                <span></span>
-                <span></span>
+                <a onclick="activeClass()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </a>
 
             </div>
 
@@ -92,20 +94,116 @@
 
                         <span>
 
-                            <img src="./images/Logo.png" width="50px" height="50px" alt="">
+                            <i class="fa fa-home fa-x" aria-hidden="true"></i>
 
                         </span>
 
-                        <span>home</span>
+                        <span>صفحه اصلی</span>
 
                     </a>
 
                 </li>
-             
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fa fa-money" aria-hidden="true"></i>
+
+                        </span>
+
+                        <span>تعرفه ها</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fa fa-sign-in" aria-hidden="true"></i>
+
+                        </span>
+
+                        <span>ورود</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fas fa-user-plus"></i>
+
+                        </span>
+
+                        <span>ثبت نام</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fas fa-users"></i>
+
+                        </span>
+
+                        <span>درباره ما</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fas fa-phone"></i>
+
+                        </span>
+
+                        <span>تماس با ما</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <img src="./images/Onlinechat.png" />
+
+                        </span>
+
+                        <span>گفتگو با پشتیبانی</span>
+
+                    </a>
+
+                </li>
+
             </ul>
 
         </div>
-        
+
     </section>
     <!-- #endregion Sidebar -->
 
@@ -113,5 +211,10 @@
 <script src="https://kit.fontawesome.com/53ba35c5df.js"></script>
 <script src="./js/bootstrap.min.js"></script>
 <script src="./js/jquery-3.6.0.min.js"></script>
+<script>
+    function activeClass() {
+        $('.sidebar').toggleClass('active');
+    }
+</script>
 
 </html>

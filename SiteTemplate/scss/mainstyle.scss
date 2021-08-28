@@ -1,7 +1,7 @@
 $color-blue: #0d6efd;
 $color-indigo: #6610f2;
 $color-purple: #6f42c1;
-$color-pink: #d63384;
+$color-pink: #EF2674;
 $color-danger: #dc3545;
 $color-orange: #fd7e14;
 $color-yellow: #ffc107;
@@ -10,7 +10,7 @@ $color-teal: #20c997;
 $color-cyan: #0dcaf0;
 $color-white: #fff;
 $color-gray: #6c757d;
-$color-gray-dark: #343a40;
+$color-gray-dark: #535c61;
 $color-primary: #0d6efd;
 $color-secondary: #6c757d;
 $color-light: #f8f9fa;
@@ -45,6 +45,7 @@ $box-shadow:0 .125rem .25rem rgba(0, 0, 0, .075) !important;
     background-color: $color-white;
 }
 
+
 @font-face {
     font-family: "IranSansWeb";
     src: url("../fonts/IRANSansWeb_Light.eot");
@@ -71,6 +72,12 @@ a:hover {
 
 li {
     list-style-type: none
+}
+
+.circleBorder {
+    border: 2px solid $color-gray-dark;
+    border-radius: 100px;
+    padding: 5px;
 }
 
 @import '_header.scss';

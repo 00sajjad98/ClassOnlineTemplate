@@ -4,5 +4,133 @@
     position: fixed;
     top: 0;
     right: 0;
-    border-radius: 30px 0 0 30px;
+    border-radius: 40px 0 0 30px;
+    width: 80px;
+}
+
+.sidebar-header-arrow-icon {
+
+    transition: all .5s ease;
+    transform: rotate(180deg);
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+
+    span {
+        width: 30px;
+        height: 4px;
+        background: $color-blue;
+        display: block;
+        margin: 1px 0;
+        background-color: $color-pink;
+        border-radius: 10px;
+    }
+
+    span:first-child,
+    span:last-child {
+        width: 15px;
+    }
+
+    span:first-child {
+        transform: rotate(45deg);
+    }
+
+    span:nth-child(2) {
+        transform: translateX(-1px);
+    }
+
+    span:last-child {
+        transform: rotate(-45deg);
+    }
+}
+
+.sidebar-header-logo {
+
+
+    display: none;
+    justify-content: end;
+    margin-top: 10px;
+    padding-left: 10px;
+    height: 62px;
+
+    a {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    img {
+        width: 60px;
+        height: 30px;
+    }
+
+    p {
+        font-size: 8pt;
+    }
+}
+
+.sidebar-content {
+
+    padding-right: 10px;
+
+    ul,
+    li {
+        padding: 0;
+    }
+
+    ul li a {
+        display: block;
+        padding: 10px 20px 10px 10px;
+        cursor: pointer;
+
+
+        span:nth-child(2) {
+            display: none;
+
+        }
+
+        i {
+            color: $color-gray-dark !important;
+            font-size: 14pt;
+        }
+
+        img {
+            width: 23px;
+            height: 18px;
+        }
+
+        &:hover {
+            border-left: 3px solid $color-primary;
+            border-radius: 2px;
+
+            span,
+            i {
+                color: $color-primary !important;
+                border-color: $color-primary !important;
+            }
+        }
+
+    }
+
+}
+
+
+.sidebar.active {
+    width: 250px;
+
+    .sidebar-header-arrow-icon {
+        transform: rotate(0deg);
+    }
+
+    .sidebar-header-logo {
+        display: flex;
+    }
+
+
+    .sidebar-content span:nth-child(2) {
+        display: inline;
+        margin-right: 20px;
+    }
+
 }
