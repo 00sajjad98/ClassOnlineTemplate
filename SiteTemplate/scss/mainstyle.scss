@@ -40,6 +40,11 @@ $box-shadow:0 .125rem .25rem rgba(0, 0, 0, .075) !important;
     flex-direction: column !important;
 }
 
+@mixin lightBackground {
+    box-shadow: $box-shadow;
+    background-color: $color-white;
+}
+
 @font-face {
     font-family: "IranSansWeb";
     src: url("../fonts/IRANSansWeb_Light.eot");
