@@ -1,0 +1,40 @@
+.introducingUs-content {
+    @include flex-column();
+    justify-content: center;
+    height: 100%;
+
+    h1 {
+        font-size: 50pt;
+        text-shadow: $text-shadow;
+    }
+
+    p:nth-child(2) {
+        font-size: $font-size-meduim;
+        text-shadow: $text-shadow;
+    }
+
+    p:nth-child(3),
+    p:nth-child(4) {
+        font-size: $font-size-small;
+        text-shadow: $text-shadow;
+    }
+
+}
+
+
+.introducingUs-buttons {
+    a {
+        color: $color-white;
+        padding: 5px 20px;
+        border-radius: 5px;
+        box-shadow: $box-shadow;
+
+        &:first-child {
+            background: linear-gradient(45deg, #FF6A00, #EE0979);
+        }
+
+        &:last-child {
+            background: linear-gradient(45deg, #26C6DA, #0288D1);
+        }
+    }
+}
