@@ -1,0 +1,30 @@
+.little-information {
+
+    .little-information-content {
+
+        @include flex-column();
+        @include custom-box();
+        justify-content: space-between;
+
+        .little-information-content-img {
+
+            @include center-x();
+
+            img {
+                width: 70px;
+                height: 70px;
+            }
+        }
+
+        .little-information-content-description {
+
+            @include center-x();
+
+            p {
+                margin: 0px;
+                padding: 0px;
+            }
+        }
+
+    }
+}

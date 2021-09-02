@@ -1,3 +1,7 @@
+.introducingUs{
+    height: 100vh
+}
+
 .introducingUs-content {
     @include flex-column();
     justify-content: center;
