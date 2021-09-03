@@ -79,6 +79,7 @@ $font-size-very-small:10pt;
 
 body {
     background-color: #F5F6FA !important;
+    position: relative;
 }
 
 a,
@@ -100,3 +101,4 @@ li {
 @import '_sidebar.scss';
 @import '_introducingUs.scss';
 @import '_littleInformation.scss';
+@import '_liveChat.scss';
