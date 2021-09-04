@@ -1,0 +1,40 @@
+.class-facilities {
+    margin: 10px 0;
+
+    .class-facilities-header {
+        margin: 10px 0;
+        @include center-x();
+
+        span {
+            font-size: $font-size-meduim;
+
+            &:nth-child(2) {
+                color: $color-pink;
+                text-shadow: $text-shadow
+            }
+        }
+    }
+
+    .class-facilities-content {
+
+        @include custom-box();
+
+        .class-facilities-content-img {
+            @include center-x();
+
+            img {
+                height: 60px
+            }
+        }
+
+        .class-facilities-content-description {
+            @include center-x();
+
+            p {
+                font-size: $font-size-very-small;
+            }
+
+        }
+
+    }
+}

@@ -59,6 +59,7 @@ $font-size-very-small:10pt;
     filter: drop-shadow(0 0 .25rem rgba(0, 0, 0, .4));
     border-radius: 15px;
     background-color: $color-white;
+    margin: 10px 0;
 }
 
 
@@ -91,6 +92,11 @@ li {
     list-style-type: none
 }
 
+p {
+    margin: 0;
+    padding: 0;
+}
+
 .circleBorder {
     border: 2px solid $color-gray-dark;
     border-radius: 100px;
@@ -102,3 +108,4 @@ li {
 @import '_introducingUs.scss';
 @import '_littleInformation.scss';
 @import '_liveChat.scss';
+@import '_classFacilities.scss';
