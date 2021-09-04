@@ -1,6 +1,6 @@
 .sidebar {
     background-color: $color-white;
-    box-shadow: $box-shadow;
+    // box-shadow: $box-shadow;
     width: 60px;
     height: 100vh;
     position: fixed;
@@ -8,6 +8,7 @@
     right: 0;
     border-radius: 20px 0 0 20px;
     transition: all .5s ease;
+    filter: drop-shadow($drop-shadow);
 
     .sidebar-header {
         height: 60px;

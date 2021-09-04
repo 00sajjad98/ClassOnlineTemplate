@@ -20,6 +20,7 @@ $color-black:#000;
 
 $box-shadow:0 .125rem .25rem rgba(0, 0, 0, .075) !important;
 $text-shadow:1px 1px rgba($color: black, $alpha: .3);
+$drop-shadow:0 0 .25rem rgba(0, 0, 0, .4);
 
 $font-size-very-big:40pt;
 $font-size-big:30pt;
@@ -79,7 +80,7 @@ $font-size-very-small:10pt;
 }
 
 body {
-    background-color: #F5F6FA !important;
+    background-color: #fff !important;
     position: relative;
 }
 
@@ -103,9 +104,24 @@ p {
     padding: 5px;
 }
 
+fieldset {
+    border: 1px solid #707070;
+    padding: 10px
+}
+
+fieldset legend {
+    float: none;
+    width: auto;
+    color: #707070;
+    padding: 0 10px;
+    margin: 0;
+    font-size: $font-size-very-small
+}
+
 @import '_header.scss';
 @import '_sidebar.scss';
 @import '_introducingUs.scss';
 @import '_littleInformation.scss';
 @import '_liveChat.scss';
 @import '_classFacilities.scss';
+@import '_footer.scss';

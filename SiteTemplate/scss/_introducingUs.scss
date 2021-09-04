@@ -12,6 +12,10 @@
         text-shadow: $text-shadow;
     }
 
+    h1,p{
+        margin-bottom: 10px;
+    }
+
     p:nth-child(2) {
         font-size: $font-size-meduim;
         text-shadow: $text-shadow;

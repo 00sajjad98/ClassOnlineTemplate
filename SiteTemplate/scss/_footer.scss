@@ -1,0 +1,137 @@
+.footer {
+
+    .footer-content {
+        background-color: $color-dark !important;
+
+        .userful-links {
+            height: 100%;
+
+            header {
+                font-size: $font-size-meduim;
+                color: $color-white;
+            }
+
+            ul {
+                padding: 0;
+                padding-right: 20px;
+                margin-top: 10px;
+
+                li {
+                    color: $color-blue;
+                    margin: 10px 0;
+
+                    list-style: disc !important;
+
+                    a {
+                        color: $color-white;
+                    }
+                }
+            }
+        }
+
+        .ways-to-communicate-with-us {
+
+            height: 100%;
+            @include flex-column();
+            justify-content: space-between;
+
+            .ways-to-communicate-with-us-header {
+
+                header {
+                    color: $color-white;
+                    font-size: $font-size-meduim;
+                    text-align: center;
+                }
+
+            }
+
+            .with-email,
+            .with-phone {
+                display: flex;
+                justify-content: space-between;
+
+                span {
+                    font-size: $font-size-small;
+                    color: $color-white;
+
+                    i {
+                        color: $color-white;
+                    }
+                }
+
+            }
+
+        }
+
+        .last-part {
+            height: 100%;
+            @include flex-column();
+            justify-content: space-between;
+
+            .social-networks {
+
+                .social-networks-header {
+                    header {
+                        color: $color-white;
+                        font-size: $font-size-meduim;
+                        text-align: center;
+                    }
+                }
+
+                .social-networks-content {
+                    margin-top: 10px;
+                    display: flex;
+                    justify-content: space-between;
+
+                    a {
+
+                        i {
+                            transition: all .5s ease;
+                            font-size: $font-size-meduim;
+                            color: $color-white;
+
+                            &:hover {
+                                color: $color-pink;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .subscribe-to-newsletter {
+                fieldset {
+                    border: 3px solid white;
+                    border-radius: 10px;
+
+                    legend {
+                        font-size: $font-size-small;
+                        color: $color-white;
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+.custom-input {
+    position: relative;
+    @include custom-box();
+    width: 100%;
+
+    input {
+        background: none;
+        border: none;
+        width: 100%;
+    }
+
+    a {
+        position: absolute;
+        left: 0px;
+        background-color: $color-blue;
+        color: $color-white;
+        padding: 13px 5px;
+        top: 0;
+        border-radius: 10px 0 0 10px;
+    }
+}
