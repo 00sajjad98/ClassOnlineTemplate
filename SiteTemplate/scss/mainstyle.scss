@@ -82,6 +82,8 @@ $font-size-very-small:10pt;
 body {
     background-color: #fff !important;
     position: relative;
+    margin: 0;
+    padding: 0;
 }
 
 a,
@@ -125,3 +127,4 @@ fieldset legend {
 @import '_liveChat.scss';
 @import '_classFacilities.scss';
 @import '_footer.scss';
+@import '_imagesThatMove.scss';
