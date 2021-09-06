@@ -3,8 +3,7 @@
 }
 
 .parent-logo {
-    display: flex;
-    justify-content: end;
+    float: left;
 
     a {
         @include flex-column();
