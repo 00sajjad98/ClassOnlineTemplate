@@ -11,7 +11,8 @@
         "../scss/_liveChat.scss",
         "../scss/_classFacilities.scss",
         "../scss/_footer.scss",
-        "../scss/_imagesThatMove.scss"
+        "../scss/_imagesThatMove.scss",
+        "../scss/_medias.scss"
     ],
     "names": [],
     "file": "mainstyle.min.css"
