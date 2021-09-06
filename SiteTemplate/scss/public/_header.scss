@@ -3,8 +3,14 @@
 }
 
 .parent-logo {
-    @include flex-column();
-    align-items: flex-end;
+    display: flex;
+    justify-content: end;
+
+    a {
+        @include flex-column();
+        align-items: center;
+    }
+
 }
 
 .logo {

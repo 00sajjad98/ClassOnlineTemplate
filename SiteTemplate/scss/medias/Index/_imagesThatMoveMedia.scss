@@ -1,0 +1,30 @@
+@media screen and (max-width:568px) {
+    .images-that-move {
+        .images-that-move-content {
+
+            .first-images,
+            .second-images {
+                div {
+                    &:first-child {
+                        width: 150px;
+                        height: 150px;
+                    }
+
+                    &:not(:first-child) {
+                        width: 100px;
+                        height: 100px;
+                    }
+                }
+
+            }
+
+            .first-images.active div:nth-child(2){
+                right: 215px;
+            }
+
+            .second-images.active div:nth-child(2){
+                left: 215px;
+            }
+        }
+    }
+}

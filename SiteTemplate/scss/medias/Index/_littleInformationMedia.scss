@@ -1,0 +1,20 @@
+@media screen and (max-width:500px) {
+    .little-information-content-img {
+        img {
+            width: 50px !important;
+            height: 50px !important;
+        }
+    }
+
+    .little-information-content-description {
+        p {
+            font-size: 9pt;
+        }
+    }
+}
+
+@media screen and (max-width:800px){
+    .little-information {
+        margin-top: 10px!important;
+    }
+}

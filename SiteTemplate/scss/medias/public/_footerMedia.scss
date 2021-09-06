@@ -1,0 +1,42 @@
+@media screen and (max-width:992px) {
+
+    .footer-content {
+
+        .ways-to-communicate-with-us-header,
+        .userful-links,
+        .social-networks-header {
+
+            header {
+                font-size: $font-size-small !important;
+            }
+        }
+
+        .userful-links>*,
+        .with-email>*,
+        .with-phone>*,
+        .social-networks-content>* {
+
+            font-size: $font-size-very-small !important;
+
+        }
+
+        .ways-to-communicate-with-us {
+            height: 0% !important;
+        }
+
+        .subscribe-to-newsletter {
+            fieldset {
+                border: 1px solid white;
+            }
+
+            legend {
+                font-size: $font-size-very-small !important;
+            }
+        }
+
+        .ways-to-communicate-with-us,
+        .social-networks {
+            margin: 20px 0;
+        }
+    }
+}

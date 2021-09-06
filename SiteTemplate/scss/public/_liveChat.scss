@@ -1,6 +1,6 @@
 .live-chat {
 
-    z-index: 100;
+    z-index: 9999999;
 
     .live-chat-content {
         @include custom-box();

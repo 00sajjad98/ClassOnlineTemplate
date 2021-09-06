@@ -1,0 +1,148 @@
+@media screen and (min-width:200px) {
+    .introducingUs {
+        height: 70vh;
+    }
+}
+
+@media screen and (min-width:400px) {
+    .introducingUs {
+        height: 80vh;
+    }
+}
+
+@media screen and (min-width:500px) {
+    .introducingUs {
+        height: 90vh;
+    }
+}
+
+@media screen and (min-width:576px) {
+
+    .introducingUs-content {
+        h1 {
+            font-size: $font-size-big;
+            text-align: center;
+        }
+
+        p {
+            font-size: $font-size-small !important;
+            text-align: center;
+        }
+
+        .introducingUs-buttons {
+            @include center-x();
+            margin-bottom: 30px;
+
+            a {
+                margin: 0 5px;
+                font-size: 12pt;
+            }
+        }
+    }
+}
+
+@media screen and (max-width:576px) {
+
+    .introducingUs-content {
+
+        h1 {
+            font-size: $font-size-meduim;
+            text-align: center;
+        }
+
+        p {
+            font-size: 12pt !important;
+            text-align: center;
+        }
+
+        .introducingUs-buttons {
+            @include center-x();
+            padding-bottom: 5px;
+
+            a {
+                margin: 0 5px;
+                font-size: $font-size-very-small;
+            }
+        }
+    }
+}
+
+@media screen and (min-width:768px) {
+    .introducingUs {
+        height: 40vh !important;
+    }
+
+    .introducingUs-content {
+        h1 {
+            font-size: $font-size-big;
+            text-align: right !important;
+        }
+
+        p {
+            font-size: $font-size-small !important;
+            text-align: right !important;
+        }
+
+        .introducingUs-buttons {
+            display: flex;
+            justify-content: right !important;
+            margin-bottom: 30px;
+
+            a {
+                margin: 0 5px;
+                font-size: 12pt;
+            }
+        }
+    }
+}
+
+@media screen and (min-width:992px) {
+
+    .introducingUs {
+        height: 60vh !important;
+    }
+
+    .introducingUs-content {
+
+        h1 {
+            font-size: $font-size-very-big !important;
+        }
+
+        p {
+            font-size: $font-size-small !important;
+        }
+
+        .introducingUs-buttons {
+            @include center-x();
+            padding-bottom: 5px;
+
+            a {
+                margin: 0 5px;
+                font-size: $font-size-small;
+            }
+        }
+    }
+}
+
+@media screen and (min-width:1200px) {
+    .introducingUs {
+        height: 80vh !important;
+    }
+
+    .introducingUs-content {
+
+        h1 {
+            font-size: 45pt !important;
+        }
+
+        p {
+            font-size: 17pt !important;
+        }
+    }
+}
+
+@media screen and (min-width:1400px) {
+    .introducingUs {
+        height: 90vh !important;
+    }
+}
