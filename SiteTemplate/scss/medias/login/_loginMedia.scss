@@ -1,0 +1,116 @@
+@media screen and (min-width:200px) {
+
+    .login {
+
+        .login-content>.row {
+            display: flex;
+            flex-direction: column-reverse;
+
+            .login-content-header {
+
+                header {
+                    font-size: $font-size-small;
+                }
+
+            }
+
+            .login-content-form-buttons {
+
+                display: flex;
+                flex-wrap: wrap;
+
+                label,
+                button {
+                    font-size: 12pt;
+                    margin: 5px 0;
+                }
+
+           
+            }
+
+            .other-link {
+                a {
+                    font-size: $font-size-very-small;
+                }
+            }
+
+            .login-content-img {
+                @include center-x();
+
+                img {
+                    width: 150px;
+                    height: 150px;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width:568px) {
+    .login-content-header {
+
+        header {
+            font-size: 17pt !important;
+        }
+
+    }
+
+    .login-content-img {
+        @include center-x();
+
+        img {
+            width: 250px !important;
+            height: 250px !important;
+            ;
+        }
+    }
+}
+
+@media screen and (min-width:768px) {
+    .login-content-header {
+
+        header {
+            font-size: $font-size-meduim !important;
+        }
+
+    }
+
+    .login-content-img {
+        @include center-x();
+
+        img {
+            width: 300px !important;
+            height: 300px !important;
+            ;
+        }
+    }
+}
+
+@media screen and (min-width:992px) {
+
+    .login {
+
+        .login-content>.row {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+    }
+
+    .login-content-header {
+
+        header {
+            font-size: $font-size-meduim !important;
+        }
+
+    }
+
+    .login-content-img {
+        @include center-x();
+
+        img {
+            width: 500px !important;
+            height: 500px !important;
+        }
+    }
+}
