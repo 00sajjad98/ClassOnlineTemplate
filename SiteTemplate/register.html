@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت نام در سایت</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/mainstyle.min.css">
+</head>
+
+<body>
+
+    <!-- #region Header -->
+
+    <section class="header">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-12">
+
+                    <div class="parent-logo">
+
+                        <a href="index.html">
+
+                            <img src="./images/Logo.png" class="logo" alt="لوگوی کلاس آنلاین ایرانیان">
+
+                            <p class="about-logo">
+
+                                <span>کلاس آنلاین</span>
+                                <span>ایرانیان</span>
+
+                            </p>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- #endregion Header -->
+
+    <!-- #region Sidebar -->
+
+    <!-- <section class="sidebar">
+
+        <div class="sidebar-header">
+
+            <div class="sidebar-header-arrow-icon">
+
+                <a onclick="AddActiveClass('.sidebar')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </a>
+
+            </div>
+
+            <div class="sidebar-header-logo">
+
+                <a href="index.html">
+
+                    <img src="./images/Logo.png" class="logo" alt="لوگوی کلاس آنلاین ایرانیان">
+
+                    <p class="about-logo">
+
+                        <span>کلاس آنلاین</span>
+                        <span>ایرانیان</span>
+
+                    </p>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="sidebar-content">
+
+            <ul>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fa fa-home fa-x" aria-hidden="true"></i>
+
+                        </span>
+
+                        <span>صفحه اصلی</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fa fa-money" aria-hidden="true"></i>
+
+                        </span>
+
+                        <span>تعرفه ها</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fa fa-sign-in" aria-hidden="true"></i>
+
+                        </span>
+
+                        <span>ورود</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fas fa-user-plus"></i>
+
+                        </span>
+
+                        <span>ثبت نام</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fas fa-users"></i>
+
+                        </span>
+
+                        <span>درباره ما</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <i class="fas fa-phone"></i>
+
+                        </span>
+
+                        <span>تماس با ما</span>
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        <span>
+
+                            <img src="./images/Livechat.png" />
+
+                        </span>
+
+                        <span>گفتگو با پشتیبانی</span>
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section> -->
+
+    <!-- #endregion Sidebar -->
+
+    <!-- #region beardcrumb -->
+
+    <section class="custom-beardcrumb">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <a href="#" class="custom-beardcrumb-content">صفحه اصلی</a>
+                    <a aria-readonly="true">ثبت نام در سایت</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- #endregion beardcrumb -->
+
+    <!-- #region register-->
+
+    <section class="register">
+
+        <div class="container">
+
+            <div class="register-content">
+
+                <div class="row">
+
+                    <div class="col-12 col-lg-6">
+
+                        <div class="register-content-header">
+
+                            <header>ثبت نام در سایت</header>
+
+                        </div>
+
+                        <div class="register-content-form">
+
+                            <form action="#">
+
+                                <fieldset>
+
+                                    <legend>نام : (this filed is required)</legend>
+                                    <span class="text-danger"></span>
+                                    <input type="text">
+
+                                </fieldset>
+
+                                <fieldset>
+
+                                    <legend>نام خانوادگی :</legend>
+
+                                    <input type="text">
+
+                                </fieldset>
+
+                                <fieldset>
+
+                                    <legend>شماره تلفن همراه :</legend>
+
+                                    <input type="tel">
+
+                                </fieldset>
+
+                                <fieldset>
+
+                                    <legend>کلمه عبور :</legend>
+
+                                    <input type="password">
+
+                                </fieldset>
+
+                                <fieldset>
+
+                                    <legend>تکرار کلمه عبور :</legend>
+
+                                    <input type="password">
+
+                                </fieldset>
+
+                                <div class="register-content-form-buttons">
+
+                                    <label for="Rules">
+
+                                        <input type="checkbox" name="Rules" class="form-check-inline">
+
+                                        <span><a href="#">قوانین&nbsp;</a>را مطالعه و شرایط را قبول میکنم</span>
+
+                                    </label>
+                                    <button class="btn">ثبت نام</button>
+
+                                </div>
+
+
+                            </form>
+
+                        </div>
+
+                        <div class="register-content-have-account">
+                            <a href="#">
+                                <span> <i class="fa fa-sign-in" aria-hidden="true"></i></span>
+                                <span>حساب کاربری دارم</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+
+                        <div class="register-content-img">
+
+                            <img src="./images/auth.png" alt="">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- #endregion register-->
+
+    <!-- #region footer -->
+
+    <section class="footer">
+
+        <div class="footer-svg">
+
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260">
+                <path fill="#212529" fill-opacity="1"
+                    d="M0,96L48,90.7C96,85,192,75,288,90.7C384,107,480,149,576,170.7C672,192,768,192,864,181.3C960,171,1056,149,1152,128C1248,107,1344,85,1392,74.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+                </path>
+            </svg>
+
+        </div>
+
+        <div class="footer-content">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="userful-links">
+
+                            <header>لینک های مفید</header>
+
+                            <ul>
+
+                                <li>
+
+                                    <a href="#">تعرفه ها</a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="#">درباره ما</a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="#">تماس با ما</a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="#">گفتگو با پشتیبانی</a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="#">ورود به سایت</a>
+
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="ways-to-communicate-with-us">
+
+                            <div class="ways-to-communicate-with-us-header">
+                                <header>راه های ارتباطی با ما</header>
+                            </div>
+
+
+                            <div class="with-email">
+
+                                <span><i class="fa fa-envelope" aria-hidden="true"></i> </span>
+
+                                <span>shabgardetanha0098@gmail.com</span>
+                            </div>
+
+                            <div class="with-phone">
+
+                                <span><i class="fas fa-phone"></i></span>
+
+                                <span>021-33445566 &nbsp;&nbsp;&nbsp; 09109927069</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-lg-4">
+
+                        <div class="last-part">
+
+                            <div class="social-networks">
+
+                                <div class="social-networks-header">
+
+                                    <header>ما را در شبکه های اجتماعی دنبال کنید</header>
+
+                                </div>
+
+                                <div class="social-networks-content">
+
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                    <a href="#"><i class="fab fa-telegram"></i></a>
+                                    <a href="#"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                                </div>
+
+                            </div>
+
+                            <div class="subscribe-to-newsletter">
+
+                                <form action="#">
+                                    <fieldset>
+                                        <legend>عضویت در خبرنامه</legend>
+
+                                        <div class="custom-input">
+                                            <input type="text"
+                                                placeholder="برای عضویت در خبرنامه ایمیل تان را وارد کنید">
+                                            <a href="#">عضویت</a>
+                                        </div>
+                                    </fieldset>
+                                </form>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- #endregion footer -->
+
+    <!-- #region live-chat -->
+
+    <section class="live-chat">
+
+        <div class="live-chat-content">
+
+            <a href="#">
+
+                <img src="./images/Livechat.png" alt="گفتگو با پشتیبانی">
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- #endregion live-chat -->
+
+</body>
+<script src="https://kit.fontawesome.com/53ba35c5df.js"></script>
+<script src="./js/bootstrap.min.js"></script>
+<script src="./js/jquery-3.6.0.min.js"></script>
+<script src="./js/mainScripts.js"></script>
+
+</html>

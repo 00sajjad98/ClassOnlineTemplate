@@ -1,0 +1,118 @@
+@media screen and (min-width:200px) {
+
+    .register {
+
+        .register-content>.row {
+            display: flex;
+            flex-direction: column-reverse;
+
+            .register-content-header {
+
+                header {
+                    font-size: $font-size-small;
+                }
+
+            }
+
+            .register-content-form-buttons {
+
+                display: flex;
+                flex-wrap: wrap;
+
+                label,
+                button {
+                    font-size: 12pt;
+                    margin: 5px 0;
+                }
+
+                button {
+                    background: linear-gradient(45deg, #26C6DA, #0288D1);
+                    color: white;
+                }
+            }
+
+            .register-content-have-account {
+                a {
+                    font-size: $font-size-very-small;
+                }
+            }
+
+            .register-content-img {
+                @include center-x();
+
+                img {
+                    width: 150px;
+                    height: 150px;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width:568px) {
+    .register-content-header {
+
+        header {
+            font-size: 17pt !important;
+        }
+
+    }
+
+    .register-content-img {
+        @include center-x();
+
+        img {
+            width: 250px !important;
+            height: 250px !important;
+            ;
+        }
+    }
+}
+
+@media screen and (min-width:768px) {
+    .register-content-header {
+
+        header {
+            font-size: $font-size-meduim !important;
+        }
+
+    }
+
+    .register-content-img {
+        @include center-x();
+
+        img {
+            width: 300px !important;
+            height: 300px !important;
+            ;
+        }
+    }
+}
+
+@media screen and (min-width:992px) {
+
+    .register {
+
+        .register-content>.row {
+            display: flex;
+            flex-direction: row;
+        }
+    }
+
+    .register-content-header {
+
+        header {
+            font-size: $font-size-meduim !important;
+        }
+
+    }
+
+    .register-content-img {
+        @include center-x();
+
+        img {
+            width: 500px !important;
+            height: 500px !important;
+        }
+    }
+}

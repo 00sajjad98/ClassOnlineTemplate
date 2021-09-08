@@ -120,3 +120,25 @@ fieldset legend {
     margin: 0;
     font-size: $font-size-very-small
 }
+
+.custom-beardcrumb {
+    margin: 20px 0;
+
+    .custom-beardcrumb-content {
+        transition: all .3s ease;
+
+        &::after {
+            content: '/';
+            margin: 0 10px;
+            color: #212529 !important;
+        }
+
+        &:hover {
+            color: #0d6efd
+        }
+    }
+
+    a {
+        color: $color-black;
+    }
+}
