@@ -1,0 +1,57 @@
+.aboutUs {
+
+    .aboutUs-content-header,
+    .about-our-group-content-header,
+    .our-targets-content-header,
+    .our-team-header {
+        text-align: center;
+    }
+
+    .aboutUs-content-description,
+    .about-our-group-content-description,
+    .our-targets-content-description {
+        text-align: justify;
+    }
+
+    .our-team {
+        .our-team-content {
+            display: flex;
+            @include custom-box();
+            width: 100%;
+
+
+            .our-team-content-img {
+                @include center-y();
+
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+
+            .our-team-content-Bio {
+                @include flex-column();
+                justify-content: center;
+                flex-wrap: wrap;
+
+                p {
+                    text-align: center;
+                    display: block;
+                    width: 100%;
+                    text-overflow: ellipsis;
+                    overflow: hidden;
+                    white-space: nowrap;
+                }
+
+            }
+
+            .our-team-content-more-options {
+                width: 6%;
+            }
+        }
+    }
+
+    .aboutUs-content,.about-our-group-content,.our-team,.our-targets{
+        margin: 10px 0;
+    }
+}

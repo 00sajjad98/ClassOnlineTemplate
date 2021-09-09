@@ -1,0 +1,139 @@
+@media screen and (min-width:200px) {
+
+    .aboutUs {
+        .aboutUs-content {
+            .row {
+                display: flex;
+                flex-direction: column-reverse;
+            }
+        }
+
+        .aboutUs-content-header,
+        .about-our-group-content-header,
+        .our-targets-content-header,
+        .our-team-header {
+            font-size: $font-size-small;
+        }
+
+        .aboutUs-content-description,
+        .about-our-group-content-description,
+        .our-targets-content-description {
+            font-size: $font-size-very-small;
+            margin-bottom: 50px;
+        }
+
+        .about-our-group-content-header {
+            margin-top: 30px;
+        }
+
+        .aboutUs-content-img,
+        .about-our-group-content-img,
+        .our-targets-img {
+            width: 100%;
+            height: 100%;
+
+            img {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        .our-team-content-img {
+            width: 15% ;
+        }
+
+        .our-team-content-Bio {
+            width: 79% ;
+        }
+
+    }
+}
+
+@media screen and(min-width:576px) {
+
+    .aboutUs-content-img,
+    .about-our-group-content-img,
+    .our-targets-img {
+        @include center-x();
+
+        img {
+            width: 80% !important;
+            height: 90% !important;
+        }
+    }
+
+    .about-our-group-content-header {
+        margin-top: 10px !important;
+    }
+
+    .our-team-content-img {
+        width: 20% !important;
+    }
+
+    .our-team-content-Bio {
+        width: 74% !important;
+    }
+
+}
+
+@media screen and (min-width:768px) {
+
+    .aboutUs-content-header,
+    .about-our-group-content-header,
+    .our-targets-content-header,
+    .our-team-header {
+        font-size: $font-size-meduim !important;
+    }
+
+    .aboutUs-content-description,
+    .about-our-group-content-description,
+    .our-targets-content-description {
+        font-size: 12pt !important;
+        margin-bottom: 50px;
+    }
+
+    .our-team-content-img {
+        width: 25% !important;
+    }
+
+    .our-team-content-Bio {
+        width: 69% !important;
+    }
+}
+
+@media screen and (min-width:992px) {
+    .aboutUs-content {
+        .row {
+            display: flex;
+            flex-direction: row !important;
+        }
+    }
+
+}
+
+@media screen and (min-width:1200px) {
+
+    .aboutUs-content-description,
+    .about-our-group-content-description,
+    .our-targets-content-description {
+        font-size: 13pt !important;
+        margin-bottom: 50px;
+    }
+
+    .about-our-group-content-header {
+        margin-top: 30px;
+    }
+
+    .aboutUs-content-img,
+    .about-our-group-content-img,
+    .our-targets-img {
+        width: 100%;
+        height: 100%;
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+}
