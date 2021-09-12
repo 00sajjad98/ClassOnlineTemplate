@@ -1,0 +1,79 @@
+body.night-mode {
+    background-color: rgb(12, 12, 12);
+    color: $color-white;
+
+    .about-logo {
+        span:nth-child(1) {
+            color: white;
+        }
+    }
+
+    .little-information-content,
+    .first-images>div,
+    .live-chat-content,
+    .second-images>div,
+    .class-facilities-content,
+    .sidebar-content,
+    .our-team-content,
+    .login-content,
+    .register-content {
+        background-color: $color-black !important;
+        filter: drop-shadow(0 0 .25rem black) !important;
+
+    }
+
+    .custom-beardcrumb-content {
+        color: $color-white;
+
+        &:hover {
+            color: $color-red;
+        }
+
+        &::after {
+            color: $color-white !important;
+
+        }
+    }
+
+    fieldset {
+
+        border-color: $color-white;
+
+        legend {
+            color: $color-white;
+        }
+
+        input {
+            color: $color-white;
+        }
+    }
+
+    .sidebar-content {
+        ul li a {
+            span {
+                color: $color-white !important;
+            }
+        }
+    }
+
+    .register-content-form-buttons {
+        span {
+            a {
+                color: $color-red;
+            }
+        }
+    }
+
+    .register-content-have-account,
+    .other-link {
+        a {
+            span:nth-child(1) {
+                color: $color-white;
+            }
+
+            span:nth-child(2) {
+                color: red;
+            }
+        }
+    }
+}

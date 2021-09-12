@@ -70,13 +70,14 @@ $font-size-very-small:10pt;
         margin: 15px 0;
         padding-top: 5px;
 
-        input , textarea{
+        input,
+        textarea {
             background: none;
             border: none;
             width: 100%;
         }
     }
-    
+
 }
 
 
@@ -92,15 +93,16 @@ $font-size-very-small:10pt;
     font-family: "IranSansWeb";
     direction: rtl;
     outline: none;
-    color: $color-black
 }
 
 body {
-    background-color: #fff !important;
+    background-color: #fff;
+    color: $color-black;
     position: relative;
     margin: 0;
     padding: 0;
     direction: rtl;
+    transition: all 1s ease;
 }
 
 a,
@@ -157,4 +159,34 @@ fieldset legend {
     a {
         color: $color-black;
     }
+}
+
+.custom-checkbox {
+    width: 35px;
+    height: 15px;
+    -webkit-appearance: none;
+    background-color: red;
+    position: relative;
+    border-radius: 10px;
+    transition: all .3s ease
+}
+
+.custom-checkbox::before {
+    content: '';
+    position: absolute;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    transition: all .3s ease;
+    margin: -3px -2px 0 0
+}
+
+.custom-checkbox:checked {
+    background-color: #198754
+}
+
+.custom-checkbox:checked::before {
+    margin-right: 16px
 }

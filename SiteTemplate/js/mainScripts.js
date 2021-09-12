@@ -43,3 +43,34 @@ $(window).scroll(function () {
 });
 
 //#endregion
+
+//#region Night mode and light mode
+
+function darkmode() {
+  $("body").addClass("night-mode");
+  localStorage.setItem("webTheme", "dark");
+}
+
+function lightmode() {
+  $("body").removeClass("night-mode");
+  localStorage.setItem("webTheme", "light");
+}
+
+if (localStorage.getItem("webTheme") == "dark") {
+  console.log("dark");
+  darkmode();
+  $("#WebTheme").prop("checked", true);
+} else {
+  lightmode();
+  $("#WebTheme").prop("checked", false);
+}
+
+$("#WebTheme").change(function () {
+  if ($(this).prop("checked")) {
+    darkmode();
+  } else {
+    lightmode();
+  }
+});
+
+//#endregion Night mode and light mode

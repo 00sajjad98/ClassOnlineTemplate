@@ -18,6 +18,9 @@
 }
 
 .about-logo {
+    span:first-child{
+color: $color-black;
+    }
     span:last-child {
         color: $color-red;
     }
