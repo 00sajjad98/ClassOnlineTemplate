@@ -1,0 +1,43 @@
+.contactUs , .we-value-your-opinion {
+
+    .contactUs-content ,.we-value-your-opinion-content {
+
+        .contactUs-content-header , .we-value-your-opinion-content-header{
+            header {
+                text-align: center;
+
+            }
+        }
+
+        .contactUs-content-description , .we-value-your-opinion-content-description {
+            text-align: justify;
+        }
+
+    }
+
+}
+
+.ways-to-communicate-with-us{
+    .ways-to-communicate-with-us-content{
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+.send-comment{
+
+    .send-comment-content{
+
+        @include custom-fieldset();
+
+        button{
+            @include custom-box();
+            border-radius: 5px;
+            color: $color-white;
+            background-color: $color-pink;
+            float: left;
+            padding: 5px 17px;
+        }
+    }
+
+}

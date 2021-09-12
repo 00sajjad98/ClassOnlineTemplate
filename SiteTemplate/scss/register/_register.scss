@@ -14,17 +14,8 @@
         }
 
         .register-content-form {
-            fieldset {
-                border-radius: 5px;
-                margin: 15px 0;
-                padding-top: 5px;
 
-                input {
-                    background: none;
-                    border: none;
-                    width: 100%;
-                }
-            }
+            @include custom-fieldset();
 
             .register-content-form-buttons {
                 display: flex;

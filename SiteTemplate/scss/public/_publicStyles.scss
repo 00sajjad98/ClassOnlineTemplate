@@ -63,6 +63,22 @@ $font-size-very-small:10pt;
     margin: 10px 0;
 }
 
+@mixin custom-fieldset {
+
+    fieldset {
+        border-radius: 5px;
+        margin: 15px 0;
+        padding-top: 5px;
+
+        input , textarea{
+            background: none;
+            border: none;
+            width: 100%;
+        }
+    }
+    
+}
+
 
 @font-face {
     font-family: "IranSansWeb";

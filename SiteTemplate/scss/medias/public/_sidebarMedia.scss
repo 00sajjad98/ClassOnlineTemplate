@@ -1,0 +1,27 @@
+@media screen and (min-width:200px) {
+
+    .sidebar-arrow-icon {
+
+        right: 5% !important;
+
+    }
+
+    .sidebar.active .sidebar-content {
+        width: 100vw !important;
+    }
+
+}
+
+@media screen and (min-width:576px) {
+    .sidebar.active .sidebar-content {
+        width: 300px !important;
+    }
+}
+
+@media screen and (min-width:1200px) {
+    .sidebar-arrow-icon {
+
+        right: 2% !important;
+
+    }
+}

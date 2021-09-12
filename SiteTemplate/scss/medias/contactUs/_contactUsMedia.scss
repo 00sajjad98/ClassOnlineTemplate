@@ -1,0 +1,119 @@
+@media screen and (min-width:200px) {
+
+    .contactUs,
+    .we-value-your-opinion {
+        margin: 10px 0;
+
+        .contactUs-content>.row {
+            display: flex;
+            flex-direction: column-reverse;
+        }
+
+
+
+        .contactUs-content-header,
+        .we-value-your-opinion-content-header {
+
+            margin: 10px 0;
+
+            header {
+
+                font-size: $font-size-small;
+                text-align: center;
+
+            }
+        }
+
+        .contactUs-content-description,
+        .we-value-your-opinion-content-description {
+            font-size: $font-size-very-small;
+        }
+
+        .contactUs-content-img,
+        .we-value-your-opinion-content-img {
+            @include center-x();
+
+            img {
+                width: 300px;
+                height: auto;
+            }
+        }
+
+    }
+
+    .ways-to-communicate-with-us {
+
+        .ways-to-communicate-with-us-content {
+
+            @include flex-column();
+
+            .with-email,
+            .with-phone {
+                text-align: center;
+                @include custom-box();
+                border-radius: 5px;
+            }
+
+        }
+
+    }
+
+}
+
+@media screen and (min-width:600px) {
+    .ways-to-communicate-with-us {
+
+        .ways-to-communicate-with-us-content {
+
+            display: flex;
+            flex-direction: row !important;
+            justify-content: space-between;
+
+            .with-email,
+            .with-phone {
+                text-align: center;
+                padding: 0px;
+                filter: none;
+                border-radius: 0px;
+                background: none;
+                margin: 0px;
+                border-radius: 0px;
+            }
+
+        }
+
+    }
+
+}
+
+@media screen and (min-width:992px) {
+    .contactUs-content>.row {
+        display: flex;
+        flex-direction: row !important;
+    }
+    
+    .contactUs-content-header,
+    .we-value-your-opinion-content-header {
+        header {
+
+            font-size: $font-size-meduim!important;
+            text-align: center;
+
+        }
+    }
+
+    .contactUs-content-description,
+    .we-value-your-opinion-content-description {
+        font-size: 12pt!important;
+    }
+
+    .contactUs-content-img,
+    .we-value-your-opinion-content-img {
+
+        img {
+            width: 350px!important;
+            height: auto;
+        }
+    }
+
+}
