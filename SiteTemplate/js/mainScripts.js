@@ -57,7 +57,6 @@ function lightmode() {
 }
 
 if (localStorage.getItem("webTheme") == "dark") {
-  console.log("dark");
   darkmode();
   $("#WebTheme").prop("checked", true);
 } else {
